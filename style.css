@@ -392,7 +392,7 @@ nav, section, footer {
   align-items: center;
   justify-content: space-between;
   padding: 8px 0;
-  border-bottom: 1px dashed rgba(199,112,240,0.2);
+  border-bottom: 1px dashed rgba(112, 146, 240, 0.2);
 }
 
 .language-item:last-child { border-bottom: none; }
@@ -412,8 +412,8 @@ nav, section, footer {
   width: 14px;
   height: 14px;
   border-radius: 50%;
-  background: rgba(199,112,240,0.2);
-  border: 1.5px solid rgba(199,112,240,0.6);
+  background: rgba(112, 178, 240, 0.2);
+  border: 1.5px solid rgba(112, 172, 240, 0.6);
 }
 
 .dot.filled {
@@ -423,8 +423,8 @@ nav, section, footer {
 }
 
 .dot.half {
-  background: linear-gradient(90deg, #c770f0 50%, transparent 50%);
-  border-color: rgba(199,112,240,0.6);
+  background: linear-gradient(90deg, #70a3f0 50%, transparent 50%);
+  border-color: rgba(112, 172, 240, 0.6);
 }
 
 /* =====================================================
@@ -441,7 +441,7 @@ nav, section, footer {
   gap: 10px;
   padding: 12px 20px;
   border-radius: 24px;
-  outline: 1.7px solid rgba(200,137,230,0.64);
+  outline: 1.7px solid rgba(137, 188, 230, 0.64);
   box-shadow: 4px 5px 4px 3px rgba(89,4,168,0.14);
   transition: transform 0.4s ease, outline-color 0.3s;
   cursor: pointer;
@@ -450,7 +450,7 @@ nav, section, footer {
 
 .tech-icons:hover {
   transform: scale(1.06);
-  outline: 2.2px solid rgba(197,115,230,0.88);
+  outline: 2.2px solid rgba(115, 174, 230, 0.88);
 }
 
 .tech-icon-images {
@@ -467,8 +467,8 @@ nav, section, footer {
 
 /* Strengths */
 .strength-card {
-  background: rgba(199,112,240,0.06);
-  border: 1px solid rgba(199,112,240,0.2);
+  background: rgba(112, 136, 240, 0.06);
+  border: 1px solid rgba(112, 178, 240, 0.2);
   border-radius: 16px;
   padding: 24px 16px;
   text-align: center;
@@ -479,7 +479,7 @@ nav, section, footer {
 
 .strength-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 20px rgba(199,112,240,0.3);
+  box-shadow: 0 8px 20px rgba(112, 172, 240, 0.3);
 }
 
 /* =====================================================
@@ -491,7 +491,7 @@ nav, section, footer {
 
 .project-card-view {
   background: rgba(255,255,255,0.02) !important;
-  border: 1px solid rgba(119,53,136,0.4) !important;
+  border: 1px solid rgba(53, 65, 136, 0.4) !important;
   color: white !important;
   box-shadow: var(--card-shadow) !important;
   transition: transform 0.5s ease, box-shadow 0.5s ease !important;
@@ -516,7 +516,7 @@ nav, section, footer {
 }
 
 .tech-badge {
-  background-color: #623686 !important;
+  background-color: #365f86 !important;
   color: white !important;
   font-size: 0.8rem;
   padding: 4px 10px;
@@ -524,15 +524,15 @@ nav, section, footer {
 }
 
 .btn-primary {
-  background-color: #623686 !important;
-  border-color: #623686 !important;
+  background-color: #365986 !important;
+  border-color: #364f86 !important;
   color: #fff !important;
   transition: background 0.3s, transform 0.2s !important;
 }
 
 .btn-primary:hover {
-  background-color: #6d20c5d7 !important;
-  border-color: #6d20c5d7 !important;
+  background-color: #5a20c5d7 !important;
+  border-color: #5a20c5d7 !important;
   transform: translateY(-2px);
 }
 
@@ -610,7 +610,7 @@ nav, section, footer {
   left: -8px;
   top: 6px;
   background: white;
-  border: 2px solid #8a49a8;
+  border: 2px solid #497aa8;
 }
 
 /* =====================================================
@@ -624,7 +624,7 @@ nav, section, footer {
 .footer h3 { font-size: 1.5rem; color: white; }
 
 .blockquote-footer {
-  color: #a588c0 !important;
+  color: #88a7c0 !important;
   font-size: 0.85rem;
 }
 
