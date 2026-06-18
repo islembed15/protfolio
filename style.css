@@ -57,7 +57,7 @@ nav, section, footer {
   width: 7px;
 }
 ::-webkit-scrollbar-track {
-  background: #194350;
+  background: #14a5d1;
 }
 ::-webkit-scrollbar-thumb {
   background: rgba(121, 178, 216, 0.96);
